@@ -1,4 +1,4 @@
-> Commands: [sam](#sam), [secrets](#secrets), [cache](#cache), [lsa](#lsa)
+> Commands: [sam](#sam), [secrets](#secrets), [cache](#cache), [lsa](#lsa), [trust](#trust), [backupkeys](#backupkeys), [rpdata](#rpdata), [dcsync](#dcsync)
 
 ## sam
 This command dumps the Security Account Managers (`SAM`) database. It contains NTLM, and sometimes LM hash, of users passwords.

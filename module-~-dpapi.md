@@ -1,4 +1,4 @@
-> Commands: [blob](#blob), [masterkey](#masterkey), [protect](#protect)
+> Commands: [blob](#blob), [masterkey](#masterkey), [protect](#protect), [credhist](#credhist), [capi](#capi), [cng](#cng), [cred](#cred), [vault](#vault), [cache](#cache)
 
 ## blob
 

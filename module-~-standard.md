@@ -101,7 +101,8 @@ Displays versions of `mimikatz` and `Windows`
 mimikatz # version
 
 mimikatz 2.0 alpha (arch x86)
-NT     -  Windows NT 6.1 build 7601 (arch x64)
+Windows NT 6.1 build 7601 (arch x64)
+msvc 150030729 207
 ```
 
 ## cd

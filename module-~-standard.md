@@ -105,6 +105,14 @@ Windows NT 6.1 build 7601 (arch x64)
 msvc 150030729 207
 ```
 
+* `150030729 207` is the WinDDK compiler
+* `150030729 1` is the vc90 compiler (Visual Studio 2008)
+* `160040219 1` is the vc100 compiler (Visual Studio 2010)
+* `170061030 0` is the vc110(_xp) compiler (Visual Studio 2012)
+* `180040629 0` is the vc120(_xp) compiler (Visual Studio 2013)
+* `190023026 0` is the vc140(_xp) compiler (Visual Studio 2015)
+
+
 ## cd
 Change or display current directory
 

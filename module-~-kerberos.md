@@ -44,7 +44,7 @@ Keys depend of ticket :
 * for a **Golden**, they are from the `krbtgt` account;
 * for a **Silver**, it comes from the "computer account" or "service account".
 
-All of that, from `NTDS.DIT`, [`lsadump::lsa /inject`](module-~-lsadump#lsa) or [`lsadump::lsa /patch`](module-~-lsadump#lsa)).
+All of that, from `NTDS.DIT`, [`lsadump::dcsync`](module-~-lsadump#dcsync), [`lsadump::lsa /inject`](module-~-lsadump#lsa) or [`lsadump::lsa /patch`](module-~-lsadump#lsa)).
 You must choose one :
 * `/rc4` or `/krbtgt` - the `NTLM` hash
 * `/aes128` - the AES128 key

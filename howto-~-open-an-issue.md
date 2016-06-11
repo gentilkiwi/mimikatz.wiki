@@ -23,7 +23,7 @@ Sometimes, Anti-virus or HIPS catch some behavior (yeah, it can happen!). Don't 
 3. What exact version of `mimikatz` are you running ?
    * it's in the header when you start it... `mimikatz 2.1 (x64) built on Jun  8 2016 23:11:47`
    * maybe you'll see yourself that it's better to run `mimikatz` x64 with Windows x64
-4. Do you run it as with administrator privilege, or `SYSTEM`?
+4. Do you run it with administrator privilege, or `SYSTEM`?
    * really? You know about UAC?
 5. How can I reproduce the issue?
 6. All information you think important for my understanding of the problem

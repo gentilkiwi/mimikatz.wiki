@@ -57,7 +57,7 @@ This will increase your chances that I spend time on it.
 At least it will make me smile.
 
 ## Give me files!
-It can contain very sensitive data: if it's not from a test machine and you really want to send it to me: encrypt and use mail.
+It can contain very sensitive data. If it's not from a test machine and you really want to send it to me: encrypt and use mail.
 
 1. For `sekurlsa` stuff, a minidump of the `lsass.exe` process
    * you can get it with Task manager and/or `procdump` (`procdump -accepteula -ma lsass.exe lsass.dmp`)
@@ -65,7 +65,7 @@ It can contain very sensitive data: if it's not from a test machine and you real
 3. For `dpapi` or `crypto` stuff, files from: https://onedrive.live.com/redir?resid=A352EBC5934F0254%213104
 4. For Kerberos stuff, tickets files (usually `*.kirbi` or `*.ccache`)
 
-I'm not a soothsayer, keep in mind that Without some of these elements, I can not help you.
+I'm not a soothsayer, keep in mind that without some of these elements, I can not help you.
 
 ## Be logic
 1. `mimikatz` will not extract private key from a smartcard/hsm/token.

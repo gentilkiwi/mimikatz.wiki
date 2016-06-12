@@ -8,7 +8,7 @@ be more prolific
 
 You can also test _n-1_ (or _n-x_) version from: https://github.com/gentilkiwi/mimikatz/releases.
 
-I'm not responsible for other versions like in `meterpreter` (`mimikatz` or `kiwi` module) or in `PowerShell` (`Invoke-Mimikatz.ps1` script). But I like them :), so don't hesitate to mention me (@gentilkiwi) in the issue, if I can do something, I will!
+I'm not responsible for other versions like in `meterpreter` (`mimikatz` or `kiwi` module) or in `PowerShell` (`Invoke-Mimikatz.ps1` script). But I like them :), so don't hesitate to mention me (@gentilkiwi) in the issue, if I can do something, [I will](/PowerShellMafia/PowerSploit/issues/147#issuecomment-224742494)!
 
 ## Check you don't have a paranoid "security" product
 Sometimes, Anti-virus or HIPS catch some behavior (yeah, it can happen!). Don't hesitate to disable them, or test `mimikatz` in another clean machine (ideally on a virtual machine, up to date).

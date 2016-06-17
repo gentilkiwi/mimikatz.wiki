@@ -3,14 +3,12 @@
 
 ## Prerequistes
 
-1. Encrypted file(s) access
+1. Encrypted file(s) access on a Windows system
    * Here I use a mapped partition on `d:\`
 2. `SystemCertificates`, `Crypto` and `Protect` folders of the user (see https://onedrive.live.com/redir?resid=A352EBC5934F0254%213104)
    * Here it's in `d:\Users\Gentil Kiwi\AppData\Roaming\Microsoft`
 3. One way to decrypt the good masterkey (usually the user password), or the masterkey itself
    * depending of the situation, it can be SHA1, NTLM, Domain backup Key, memory dump, etc... Here, I only describe password (`waza1234/`)
-
-
 
 ## Get informations and datas
 
@@ -154,7 +152,7 @@ We know that the private key is encrypted with the masterkey **`{1eccdbd2-4771-4
 Here you must have the password of the user, but:
 * You can use a hash instead of password (`/hash:xx`), NTLM for domain accounts, SHA1 for local accounts (so, not in the `SAM` database) ;
 * You can use domain backup key to recover masterkeys ;
-* In some cases, you can use a previous password with `CREDHIST`and local accounts.
+* In some cases, you can use a previous password with `CREDHIST` ;
 * If you have a `LSASS`/`Kernel` full memory dump, you can find NTLM, SHA1 and some masterkeys in memory.
 
 Here, we will use the cleartext password  `waza1234/` and the SID: `S-1-5-21-494464150-3436831043-1864828003-1001` (`mimikatz` can get it from the masterkey path)

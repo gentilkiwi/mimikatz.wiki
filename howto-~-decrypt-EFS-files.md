@@ -287,7 +287,7 @@ This time with `OpenSSL` version 1.x (it's not in `mimikatz`...yet?)
 ```
 > openssl x509 -inform DER -outform PEM -in B53C6DE283C00203587A03DD3D0BF66E16969A55.der -out public.pem
 > openssl rsa -inform PVK -outform PEM -in raw_exchange_capi_0_ffb75517-bc6c-4a40-8f8b-e2c555e30e34.pvk -out private.pem
-> openssl pkcs12 -in public.pem -inkey private.pem -password pass:mimikatz -CSP "Microsoft Enhanced Cryptographic Provider v1.0" -export -out cert.pfx
+> openssl pkcs12 -in public.pem -inkey private.pem -password pass:mimikatz -keyex -CSP "Microsoft Enhanced Cryptographic Provider v1.0" -export -out cert.pfx
 ```
 
 ## Installing the PFX

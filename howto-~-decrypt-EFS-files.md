@@ -199,7 +199,7 @@ Auto SID from path seems to be: S-1-5-21-494464150-3436831043-1864828003-1001
 ```
 We know that the masterkey is `d3fb9169447509d9a2d3d4f6fc0e84b4733a676add274094f91452b8fe4984ab8fe02326c8be8931122514b90f8d850205bb1a84db54fc72d1cffb521377bafc`. If you're lazy, you can use its SHA1: **`f2c9ea33a990c865e985c496fb8915445895d80b`**
 
-## Decrypting the private key
+### Decrypting the private key
 
 ```
 mimikatz # dpapi::capi /in:"D:\Users\Gentil Kiwi\AppData\Roaming\Microsoft\Crypto\RSA\S-1-5-21-494464150-3436831043-1864828003-1001\79e1ac78150e8bea8ad238e14d63145b_4f8e7ec6-a506-4d31-9d5a-1e4cbed4997b" /masterkey:f2c9ea33a990c865e985c496fb8915445895d80b

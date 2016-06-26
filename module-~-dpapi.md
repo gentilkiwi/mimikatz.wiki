@@ -2,9 +2,9 @@
 
 ## A `blob`
 
-* contains: encrypted raw data, secret, by example Vault, Credential, CAPI/CNG Private Key, Chrome password, WiFi/WWAN key...
+* contains: encrypted raw data, secret, by example Vault, Credential, CAPI/CNG Private Key, Chrome password, WiFi/WWAN key, ...
 * is used to: _what you want!_, this is the final data
-* is protected by: a `masterkey` and optionally `entropy` data and/or aditionnal `password`
+* is protected by: a `masterkey` and optionally `entropy` data **AND/OR** aditionnal `password`
 * is linked to: a `masterkey`
 
 ## A `masterkey`
@@ -49,4 +49,3 @@ When the user is a protected user, it's **NOT** the NTLM hash of the password, b
 ## wifi
 ## wwan
 ## chrome
-

@@ -1,6 +1,6 @@
 This module, one of the oldest, plays with `CryptoAPI` functions. Basically it's a little `certutil` that benefit of token impersonation, patch legacy `CryptoAPI` functions and patch `CNG` key isolation service.
 
-> Commands: [providers](#providers), [stores](#stores), [certificates](#certificates), [keys](#keys), [capi](#capi), [cng](#cng)
+> Commands: [providers](#providers), [stores](#stores), [sc](#sc), [scauth](#scauth), [certificates](#certificates), [keys](#keys), [capi](#capi), [cng](#cng)
 
 ## providers
 This command list all providers: CryptoAPI, then CNG if available (NT 6).
@@ -41,7 +41,7 @@ CNG providers :
 ## stores
 This command lists logical store in a system store.
 
-**Argument:**
+**Arguments:**
 * `/systemstore` - _optional_ - the system store that must be used to list stores (default: `CERT_SYSTEM_STORE_CURRENT_USER`)  
   It can be one of:
   * `CERT_SYSTEM_STORE_CURRENT_USER` or `CURRENT_USER`
@@ -73,10 +73,51 @@ Asking for System Store 'local_machine' (0x00020000)
 14. Windows Live ID Token Issuer
 ```
 
+## sc
+This command lists smartcard/token reader(s) on, or deported to, the system. When the CSP is available, it tries to list keys on the smartcard.
+
+```
+mimikatz # crypto::sc
+SmartCard readers:
+
+ * OMNIKEY CardMan 3x21 0
+    ATR  : 3bb794008131fe6553504b32339000d1
+    Model: G&D SPK 2.3 T=1
+    CSP  : SafeSign Standard Cryptographic Service Provider
+
+ 0. 34C99D73A1FAE4D44F9966DF626623DF18858C83
+    34C99D73A1FAE4D44F9966DF626623DF18858C83
+        Type           : AT_KEYEXCHANGE (0x00000001)
+        Exportable key : NO
+        Key size       : 1024
+
+ * SCM Microsystems Inc. SCR35xx USB Smart Card Reader 0
+```
+
+## scauth
+This command creates a client certificate for smartcard authentication, signed by a Certificate Authority
+
+**Arguments:**
+* `/caname` - the subject name of the certificate authority (needed to sign the certificate)
+* `/castore` - _optional_ - the system store that contains the certificate authority (default: `CERT_SYSTEM_STORE_LOCAL_MACHINE`)
+* `/upn` - the User Principal Name (`UPN`) targetted (eg: `user@lab.local`)
+* `/pfx` - _optional_ - the filename for saving the final certificate (default: _no file, stored in `CERT_SYSTEM_STORE_CURRENT_USER`_)
+
+```
+mimikatz # crypto::scauth /caname:KiwiAC /upn:user@lab.local /pfx:user.pfx
+CA store       : LOCAL_MACHINE
+CA name        : KiwiAC
+CA validity    : 22/08/2016 22:00:36 -> 22/08/2021 22:10:35
+Certificate UPN: user@lab.local
+Key container  : {a1bd29ec-4203-4aac-8159-40f28f96335b}
+Key provider   : Microsoft Enhanced Cryptographic Provider v1.0
+Private Export : user.pfx - OK
+```
+
 ## certificates
 This command lists certificates and properties of theirs keys. It can export certificates too.
 
-**Argument:**
+**Arguments:**
 * `/systemstore` - _optional_ - the system store that must be used (default: `CERT_SYSTEM_STORE_CURRENT_USER`)
 * `/store` - _optional_ - the store that must be used to list/export certificates (default: `My`) - full list with [`crypto::stores`](#stores)
 * `/export` - _optional_ - export all certificates to files (public parts in `DER`, private parts in `PFX` files - password protected with: `mimikatz`)
@@ -116,7 +157,7 @@ mimikatz # crypto::certificates /systemstore:local_machine /store:my /export
 ## keys
 This command lists keys, by provider. It can export keys too.
 
-**Argument:**
+**Arguments:**
 * `/provider` - _optional_ - the legacy `CryptoAPI` provider (default: `MS_ENHANCED_PROV`)
 * `/providertype` - _optional_ - the legacy `CryptoAPI` provider type (default: `PROV_RSA_FULL`)
 * `/cngprovider` - _optional_ - the `CNG` provider (default: `Microsoft Software Key Storage Provider`)

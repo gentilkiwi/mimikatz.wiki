@@ -16,6 +16,7 @@ Credential : waza1234/a
 Attributes : 0
 ```
 Don't ask me why, I don't know :)  
+But if you know, have an idea, please, poke me! (maybe avoid asking credentials when the owner makes modifications?)  
 And of course, as it just has been used to create the task, `sekurlsa::credman` (or `::logonpasswords`) exposes it:
 ```
 Authentication Id : 0 ; 183160 (00000000:0002cb78)
@@ -32,7 +33,7 @@ SID               : S-1-5-21-412031729-2859336904-2073880905-500
          * Password : waza1234/a
 ```
 ### The bonus part of the bonus part
-_Credentials are not deleted, even after deleting the scheduled task_
+_Credentials are not deleted, even after deleting the scheduled task_, again, if you know why: please poke me!
 
 ## The credentials way
 **just elevate to `SYSTEM` and ask for it** :)

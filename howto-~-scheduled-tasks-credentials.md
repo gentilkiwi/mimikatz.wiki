@@ -173,7 +173,7 @@ Decrypting Credential:
 But you can, of course, use the masterkey by yourself: `dpapi::cred /in:%systemroot%\System32\config\systemprofile\AppData\Local\Microsoft\Credentials\AA10EB8126AA20883E9542812A0F904C /masterkey:0a942e9dfc934246081ed23f371c42fc0f9fcb6dcd3285ac210cd64c26dec3adc120eee7abdd56c68acd051850fd923380bc2e3a1558354eac53c2da6e73bbce`
 
 ### _I'm feeling unlucky_ or _Let's make it "offline"_
-Maybe no key in cache, or just access to files offline 
+Maybe no key in cache, or just access to files offline  
 You need `DPAPI_SYSTEM`, user part, to decrypt the masterkey file on the disk to decrypt secret. You can make it online, or offline, both works:
 
 #### Online:

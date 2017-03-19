@@ -75,7 +75,7 @@ At least it will make me smile.
 It can contain very sensitive data. If it's not from a test machine and you really want to send it to me: encrypt and use mail.
 
 For `benjamin [at] gentilkiwi.com` you can encrypt your mail with S/MIME with this certificate:
-````
+```
 -----BEGIN CERTIFICATE-----
 MIIFBjCCA+6gAwIBAgIQX9t2zc8FxDAjX7I4AC+0dTANBgkqhkiG9w0BAQsFADB1
 MQswCQYDVQQGEwJJTDEWMBQGA1UEChMNU3RhcnRDb20gTHRkLjEpMCcGA1UECxMg

@@ -5,7 +5,7 @@
 
 1. Encrypted file(s) access on a Windows system
    * Here I use a mapped partition on `d:\`
-2. `SystemCertificates`, `Crypto` and `Protect` folders of the user (see https://onedrive.live.com/redir?resid=A352EBC5934F0254%213104)
+2. `SystemCertificates`, `Crypto` and `Protect` folders of the user (see https://1drv.ms/x/s!AlQCT5PF61KjmCAhhYO0flOcZE4e)
    * Here it's in `d:\Users\Gentil Kiwi\AppData\Roaming\Microsoft`
 3. One way to decrypt the good masterkey (usually the user password), or the masterkey itself
    * depending of the situation, it can be SHA1, NTLM, Domain backup Key, memory dump, etc... Here, I only describe password (`waza1234/`)

@@ -29,7 +29,7 @@ _Only useful in non-domain context_
 
 ## Remarks
 
-You can find the location of these files: https://onedrive.live.com/redir?resid=A352EBC5934F0254%213104  
+You can find the location of these files: https://1drv.ms/x/s!AlQCT5PF61KjmCAhhYO0flOcZE4e  
 When the user is a protected user, it's **NOT** the NTLM hash of the password, but another derived hash from it.
 
 # Commands:

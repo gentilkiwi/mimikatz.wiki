@@ -1,0 +1,1 @@
+There are somes ways to get savec credentials from the Credential Manager

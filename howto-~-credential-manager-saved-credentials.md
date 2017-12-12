@@ -267,7 +267,7 @@ Decrypting Credential:
   Attributes     : 0
 ```
 
-Good, he now have credentials:
+Good, we now have credentials:
 
 - Server: `domsrv`
 - UserName: `domusr`

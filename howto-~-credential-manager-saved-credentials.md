@@ -179,7 +179,7 @@ So, no solution ? Here, few questions to ask yourself:
 3. does a domain user who forgets his logon password lose its saved data?
 
 #### RPC
-In domain, a domain controller run a RPC Service to deal with encrypted masterkeys for users, `MS-BKRP`
+In domain, a domain controller runs a RPC Service to deal with encrypted masterkeys for users, `MS-BKRP`
 * https://winprotocoldoc.blob.core.windows.net/productionwindowsarchives/MS-BKRP/[MS-BKRP].pdf
 * https://twitter.com/gentilkiwi/statuses/746493452582526976
 
@@ -276,3 +276,15 @@ Good, he now have credentials:
 Without any particular rights.
 
 ![good](http://www.kappit.com/img/pics/201603_2341_ieghb_sm.jpg)
+
+# What you can do?
+
+Nearly nothing... the ability to decrypt its own masterkeys by RPC is by protocol/design... and is needed when using smartcard or when loosing passwords.
+
+But, storing domain credentials in the credential manager is a bad practice... even Microsoft recommend to disable it... (but in the name of legacy, will enable it by default)
+
+> **Best practices**
+>
+> It is a recommended practice to disable the ability of the Windows operating system to cache credentials on any computer where credentials are not needed. Evaluate your servers and workstations to determine the requirements. Cached credentials are designed primarily to be used on laptops that require domain credentials when disconnected from the domain.
+
+Original text and GPO to disable this kind of sensitive storage: https://technet.microsoft.com/library/jj852185.aspx

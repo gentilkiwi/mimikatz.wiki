@@ -19,6 +19,17 @@ Using 'sekurlsa.log' for logfile : OK
 
 The information that can be extracted depends on the version of Windows and authentication methods: [en] http://1drv.ms/1fCWkhu
 
+***
+Starting with Windows 8.x and 10, **by default**, there is no password in memory.
+
+_Exceptions:_
+- When DC is/are unreachable, the `kerberos` provider keeps passwords for future negocation ;
+- When `HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\SecurityProviders\WDigest`, `UseLogonCredential` (DWORD) is set to `1`, the `wdigest` provider keeps passwords ;
+- When values in `Allow*` in `HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Lsa\Credssp\PolicyDefaults` or `HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Microsoft\Windows\CredentialsDelegation`, the `tspkgs` / CredSSP provider keeps passwords.
+
+Of course, not when using _Credential Guard_.
+***
+
 > Commands: [logonpasswords](#logonpasswords), [pth](#pth), [tickets](#tickets), [ekeys](#ekeys), [dpapi](#dpapi), [minidump](#minidump), [process](#process), [searchpasswords](#searchpasswords), [msv](#msv), [wdigest](#wdigest), [kerberos](#kerberos), [tspkg](#tspkg), [livessp](#livessp), [ssp](#ssp), [credman](#credman)
 
 ## logonpasswords

@@ -134,7 +134,7 @@ I started to code it for some reasons:
 
 ### Some ressources _inspired_ by my work
 * `wce` (cleartext passwords part) by **[Hernan Ochoa](https://twitter.com/hernano)** @ [Amplia security](http://www.ampliasecurity.com)  
-  [WCE faq](http://www.ampliasecurity.com/research/wcefaq.html) & [Seclists](http://seclists.org/fulldisclosure/2013/May/226)  
+  [WCE faq](https://www.ampliasecurity.com/research/wcefaq.html) & [Seclists](http://seclists.org/fulldisclosure/2013/May/226)  
   **Details here:**  [Slides PHDays 2012 #29](http://fr.slideshare.net/gentilkiwi/mimikatz-phdays/29)
 
 * `sessiondump` by **[Steeve Barbeau](https://twitter.com/steevebarbeau)** @ [HSC](http://www.hsc.fr)  
